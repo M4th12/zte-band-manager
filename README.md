@@ -62,4 +62,4 @@ Poi compila con:
 
 ## Crediti
 
-- Protocollo e comandi GoForm basati sullo script `zte-v3.0b.min.txt` di **Miononno**.
+- Protocollo e comandi GoForm basati sullo script `zte-v3.0b.min.txt` di [Miononno](https://youtube.com/@miononno).
